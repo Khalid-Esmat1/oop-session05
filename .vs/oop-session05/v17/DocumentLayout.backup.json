@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\New Start\\oop-session05\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A5F7A1A-A9B5-4A9C-8F60-0693EE33872C}|oop-session05\\oop-session05.csproj|d:\\new start\\oop-session05\\oop-session05\\shipment.tracking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A5F7A1A-A9B5-4A9C-8F60-0693EE33872C}|oop-session05\\oop-session05.csproj|solutionrelative:oop-session05\\shipment.tracking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A5F7A1A-A9B5-4A9C-8F60-0693EE33872C}|oop-session05\\oop-session05.csproj|d:\\new start\\oop-session05\\oop-session05\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A5F7A1A-A9B5-4A9C-8F60-0693EE33872C}|oop-session05\\oop-session05.csproj|solutionrelative:oop-session05\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A5F7A1A-A9B5-4A9C-8F60-0693EE33872C}|oop-session05\\oop-session05.csproj|d:\\new start\\oop-session05\\oop-session05\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A5F7A1A-A9B5-4A9C-8F60-0693EE33872C}|oop-session05\\oop-session05.csproj|solutionrelative:oop-session05\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Shipment.cs",
+              "DocumentMoniker": "D:\\New Start\\oop-session05\\oop-session05\\Shipment.cs",
+              "RelativeDocumentMoniker": "oop-session05\\Shipment.cs",
+              "ToolTip": "D:\\New Start\\oop-session05\\oop-session05\\Shipment.cs",
+              "RelativeToolTip": "oop-session05\\Shipment.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:19:12.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Shipment.Tracking.cs",
+              "DocumentMoniker": "D:\\New Start\\oop-session05\\oop-session05\\Shipment.Tracking.cs",
+              "RelativeDocumentMoniker": "oop-session05\\Shipment.Tracking.cs",
+              "ToolTip": "D:\\New Start\\oop-session05\\oop-session05\\Shipment.Tracking.cs",
+              "RelativeToolTip": "oop-session05\\Shipment.Tracking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:18:43.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\New Start\\oop-session05\\oop-session05\\Program.cs",
+              "RelativeDocumentMoniker": "oop-session05\\Program.cs",
+              "ToolTip": "D:\\New Start\\oop-session05\\oop-session05\\Program.cs",
+              "RelativeToolTip": "oop-session05\\Program.cs",
+              "ViewState": "AgIAAAECAAAAAAAAAAAAABsCAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T17:35:28.599Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+D:\New Start\oop-session05\oop-session05\obj\Debug\net9.0\oop-session05.GeneratedMSBuildEditorConfig.editorconfig
+D:\New Start\oop-session05\oop-session05\obj\Debug\net9.0\oop-session05.AssemblyInfoInputs.cache
+D:\New Start\oop-session05\oop-session05\obj\Debug\net9.0\oop-session05.AssemblyInfo.cs
+D:\New Start\oop-session05\oop-session05\obj\Debug\net9.0\oop-session05.csproj.CoreCompileInputs.cache
+D:\New Start\oop-session05\oop-session05\bin\Debug\net9.0\oop-session05.exe
+D:\New Start\oop-session05\oop-session05\bin\Debug\net9.0\oop-session05.deps.json
+D:\New Start\oop-session05\oop-session05\bin\Debug\net9.0\oop-session05.runtimeconfig.json
+D:\New Start\oop-session05\oop-session05\bin\Debug\net9.0\oop-session05.dll
+D:\New Start\oop-session05\oop-session05\bin\Debug\net9.0\oop-session05.pdb
+D:\New Start\oop-session05\oop-session05\obj\Debug\net9.0\oop-session05.dll
+D:\New Start\oop-session05\oop-session05\obj\Debug\net9.0\refint\oop-session05.dll
+D:\New Start\oop-session05\oop-session05\obj\Debug\net9.0\oop-session05.pdb
+D:\New Start\oop-session05\oop-session05\obj\Debug\net9.0\oop-session05.genruntimeconfig.cache
+D:\New Start\oop-session05\oop-session05\obj\Debug\net9.0\ref\oop-session05.dll
